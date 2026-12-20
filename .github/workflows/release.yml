@@ -26,7 +26,7 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Build Plugin
-        uses: grafana/plugin-actions/build-plugin@build-plugin/v1.2.1
+        uses: grafana/plugin-actions/build-plugin@build-plugin/v2.0.2
         env:
           SKIP_OSV_SCANNER: true
         with:
